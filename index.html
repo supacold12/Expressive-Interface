@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gotham / The Watcher</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="terminal">
+        <header><span>GOTHAM / PRIVATE NETWORK</span><span id="state"></span></header>
+        <section class="viewport" id="viewport">
+            <img id="feed" alt="Gotham surveillance feed">
+            <canvas id="radar" tabindex="0" aria-label="Interactive scanner. Use arrow keys to move and space to interact."></canvas>
+            <div class="hud"><p id="status"></p><h1 id="title"></h1><p id="description"></p></div>
+        </section>
+        <div class="readout"><span id="coords">X: --- Y: ---</span><span id="metric"></span></div>
+        <div class="track"><div id="progress"></div></div>
+        <div class="controls"><span id="hint"></span><button id="purge">PURGE SESSION</button></div>
+        <footer>FICTIONAL SURVEILLANCE SIMULATION / SESSION DATA STAYS IN THIS PAGE</footer>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
